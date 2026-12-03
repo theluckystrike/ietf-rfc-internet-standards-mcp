@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/ietf-rfc-internet-standards-mcp",
   "title": "IETF RFC & Internet Standards MCP",
   "description": "Live IETF Datatracker RFC search, RFC details, Internet-Drafts, and Working Group docs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/ietf-rfc-internet-standards-mcp",
     "source": "github"
