@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/ietf-rfc-internet-standards-mcp",
+  "title": "IETF RFC & Internet Standards MCP",
+  "description": "Live IETF Datatracker RFC search, RFC details, Internet-Drafts, Working Group documents, and recent standards.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/ietf-rfc-internet-standards-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/ietf-rfc-internet-standards-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ietf-rfc-internet-standards-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
